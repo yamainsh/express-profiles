@@ -1,0 +1,13 @@
+{
+  "name": "express-profiles",
+  "version": "1.0.0",
+  "description": "Express server exercise for /profiles endpoint",
+  "main": "app.js",
+  "type": "module",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
